@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 14: Gestionar Notificaciones (Alumno)"
 date: 2025-02-01T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Guía para que tus alumnos sepan dónde encontrar y cómo gestionar las notificaciones importantes del taller."
 tags: ["tutorial", "notificaciones", "alumnos", "comunicación", "student"]
@@ -12,10 +13,12 @@ featured_image: "/images/tutoriales/tutorial_14_notificaciones_alumno.png"
 # Tutorial 14: Gestionar Notificaciones
 
 La comunicación fluida es clave. En TuTaller, los alumnos reciben notificaciones importantes sobre:
-*   Confirmaciones de reserva.
-*   Cancelaciones de clases.
-*   Recordatorios de vencimiento de créditos.
-*   Mensajes directos tuyos (como vimos en el Tutorial 8).
+*   Confirmaciones de reserva (también les llegan por email).
+*   El registro de la cuota, cuando marcás el mes como pago.
+*   Cambios de contraseña.
+*   Mensajes tuyos (como vimos en el Tutorial 8).
+
+Cuando se libera un lugar en una clase para la que pidieron una alerta, el aviso les llega por email.
 
 ## El Centro de Notificaciones
 
@@ -25,9 +28,8 @@ Los alumnos pueden acceder a sus mensajes haciendo clic en el ícono de la **cam
 
 ### Funcionalidades:
 
-*   **Leer**: Al hacer clic en una notificación, se expande para mostrar el mensaje completo.
-*   **Marcar como leída**: Una vez leída, pueden archivarla para mantener su bandeja limpia.
-*   **Estado**: Las notificaciones no leídas suelen destacarse para llamar la atención.
+*   **No leídas**: Aparecen primero, con el mensaje completo.
+*   **Marcar como leída**: Las pasa a la lista de notificaciones leídas.
 
 Enseñarles a tus alumnos a revisar esta sección te asegura que no se pierdan ninguna novedad importante de tu espacio.
 

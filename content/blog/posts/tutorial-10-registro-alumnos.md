@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 10: Proceso de Registro del Alumno"
 date: 2025-01-10T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Guía paso a paso sobre cómo tus alumnos se registran, inician sesión y acceden a la plataforma por primera vez."
 tags: ["tutorial", "registro", "alumnos", "student"]
@@ -15,7 +16,7 @@ Hasta ahora vimos todo desde tu lado (el administrador). Ahora vamos a ver cómo
 
 ## La Pantalla de Bienvenida
 
-Cuando tus alumnos ingresan a la URL de tu espacio (ej: `tutaller.com.ar/app/tuespacio`), se encuentran con la pantalla de inicio de sesión.
+Cuando tus alumnos ingresan a la URL de tu espacio (ej: `tuespacio.tutaller.com.ar`), se encuentran con la pantalla de inicio de sesión.
 
 ![Pantalla de Login](/images/tutoriales/tutorial_10_registro.png)
 

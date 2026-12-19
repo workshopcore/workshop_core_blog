@@ -1,12 +1,13 @@
 ---
 title: "Tutorial 4: Gestión de Clases No Recurrentes"
 date: 2024-06-15T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a crear eventos únicos, workshops y clases especiales que no se repiten semanalmente."
 tags: ["tutorial", "clases", "eventos", "admin"]
 categories: ["Tutoriales"]
 series: ["Gestión de Clases"]
-featured_image: "/images/tutoriales/tutorial_04_norecurrentes.png"
+featured_image: "/images/tutoriales/tutorial_04_norecurrentes_form.png"
 ---
 
 # Tutorial 4: Gestión de Clases No Recurrentes
@@ -24,16 +25,17 @@ A diferencia de las recurrentes, estas clases ocurren una sola vez en una fecha 
 ## Creando un Evento Único
 
 1.  Hacé clic en **"No recurrentes"** en el menú lateral.
-2.  Hacé clic en el botón **"Nueva clase"**.
+2.  Completá el formulario **"Habilitar clase en fecha especial"**.
+
 El formulario es muy similar al de las clases recurrentes, pero con una diferencia clave: **tenés que elegir una fecha específica** en el calendario, además del horario.
 
 ![Formulario de Clase No Recurrente](/images/tutoriales/tutorial_04_norecurrentes_form.png)
 
 ### Configuración del Evento
 
-*   **Nombre y Descripción**: Sé específico. "Workshop de Invertidas - Sábado 20/10".
-*   **Fecha y Hora**: Seleccioná el día exacto en el calendario.
-*   **Capacidad y Créditos**: Si es un evento especial, quizás quieras cobrar más créditos de lo habitual (ej: 3 créditos).
+*   **Nota y Color** (opcional): Es el texto que ven tus alumnos en la clase. Sé específico: "Workshop de esmaltes", "Traer mat".
+*   **Día y Horario**: Seleccioná el día exacto en el calendario.
+*   **Lugares disponibles y Créditos**: Si es un evento especial, quizás quieras cobrar más créditos de lo habitual (ej: 3 créditos).
 
 ## Visualización en el Calendario
 
@@ -41,7 +43,7 @@ Una vez creada, la clase aparecerá en tu calendario de **"Turnos reservados"** 
 
 ## Próximos Pasos
 
-Ahora que sabés crear tanto clases regulares como eventos especiales, es hora de ver cómo se ven todas estas actividades en tu calendario y controlar la asistencia.
+Ahora que sabés crear tanto clases regulares como eventos especiales, es hora de ver cómo se ven todas estas actividades en tu calendario y quiénes están anotados en cada una.
 
 ---
 

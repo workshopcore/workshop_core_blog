@@ -6,7 +6,6 @@ draft: false
 description: "Ideas prácticas para que tus alumnos avisen cuando no van y el lugar no quede vacío: recordatorios, una política de cancelación clara, incentivos y seguimiento de horarios."
 tags: ["tips", "gestión", "ausentismo", "reservas"]
 categories: ["Tips"]
-featured_image: "/images/tips/tips_01_ausentismo.png"
 ---
 
 # 5 Tips para Reducir el Ausentismo en tu Taller

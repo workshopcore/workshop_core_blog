@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 6: Gestión de Usuarios y Créditos"
 date: 2024-08-25T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Administrá tu base de alumnos: asigná créditos, controlá pagos y gestioná la información de cada usuario de forma centralizada."
 tags: ["tutorial", "usuarios", "créditos", "admin"]
@@ -11,7 +12,7 @@ featured_image: "/images/tutoriales/tutorial_06_usuarios.png"
 
 # Tutorial 6: Gestión de Usuarios y Créditos
 
-La sección **"Usuarios y créditos"** es donde administrás toda la información de tus alumnos. Desde acá podés dar de alta nuevas personas, cargarles créditos cuando pagan su cuota y ver su historial.
+La sección **"Usuarios y créditos"** es donde administrás toda la información de tus alumnos. Desde acá podés dar de alta nuevas personas, cargarles créditos cuando pagan su cuota y marcar el mes como pago.
 
 ## Listado de Alumnos
 
@@ -22,17 +23,20 @@ Al ingresar, ves una lista completa de todos los usuarios registrados en tu espa
 La tabla te muestra datos clave:
 *   **Nombre y Email**: Para identificarlos.
 *   **Créditos**: El saldo actual que tienen disponible para reservar.
-*   **Estado**: Si están activos o inactivos.
+*   **A recuperar**: Los créditos que le quedan por clases canceladas a tiempo.
+*   **Mes pago**: Si marcaste como pago el mes actual.
+
+Los alumnos desactivados están en una pestaña aparte.
 
 ## Asignando Créditos
 
 Cuando un alumno paga su cuota, tu tarea es cargarle los créditos correspondientes.
 1.  Buscá al alumno en la lista.
-2.  Hacé clic en su nombre o en el botón de edición.
-3.  En su perfil, buscá la opción para **Asignar créditos** o **Registrar pago**.
-4.  Ingresá la cantidad de créditos (o seleccioná el plan que pagó).
+2.  Hacé clic en el botón de edición.
+3.  En **Créditos disponibles**, poné el nuevo total o usá los botones **+1**, **+4** y **+8**, y guardá.
+4.  En **Pagos mensuales**, marcá el mes como pago.
 
-El sistema sumará esos créditos a su cuenta inmediatamente, permitiéndole volver a reservar clases.
+Los créditos quedan disponibles en el momento y el alumno ya puede reservar.
 
 ## Creando e Invitando Nuevos Usuarios
 

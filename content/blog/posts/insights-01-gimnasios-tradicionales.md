@@ -6,7 +6,6 @@ draft: false
 description: "Qué cambió en lo que esperan los alumnos de un gimnasio, estudio o espacio de clases, y qué podés ajustar en tu gestión para no perderlos."
 tags: ["insights", "tendencias", "digitalización", "mercado fitness", "admin"]
 categories: ["Insights"]
-featured_image: "/images/insights/insights_01_mercado.png"
 ---
 
 # Por Qué los Gimnasios Tradicionales Están Perdiendo Alumnos
@@ -44,7 +43,7 @@ Sin reservas, la asistencia se amontona. Por ejemplo: el lunes a las 19 h no ent
 ## Por Qué Ayuda Reservar
 
 1. **Es un compromiso:** reservar es decidir "voy a ir", no solo tener la posibilidad.
-2. **Hay recordatorios:** el alumno recibe avisos y se olvida menos.
+2. **Queda por escrito:** el alumno recibe la confirmación y puede volver a mirar qué reservó.
 3. **El alumno ve lo suyo:** cuántos créditos le quedan y qué clases tomó.
 4. **Menos fricción:** no tiene que llamar ni escribir para avisar que no va.
 5. **Vos ves lo que antes no veías:** quién dejó de venir, qué horarios se llenan y cuáles no.
@@ -65,7 +64,7 @@ No es que el gimnasio grande no pueda hacerlo: es que le cuesta más si sigue or
 | Aspecto | Gestión manual | Gestión con reservas online |
 |---------|----------------|-----------------------------|
 | Comunicación | Carteles y mensajes sueltos | Avisos al celular del alumno |
-| Seguimiento | Depende de la memoria | Asistencia registrada por clase |
+| Seguimiento | Depende de la memoria | Reservas registradas por clase |
 | Flexibilidad | Cuota rígida | Créditos para usar o recuperar |
 | Cancelaciones | Te enterás cuando no vienen | Se cancelan con anticipación y el lugar se libera |
 | Cupos | "Creo que hay lugar" | Cada uno ve los lugares libres |
@@ -84,7 +83,7 @@ Que los avisos (cambios de horario, feriados, lugares libres) lleguen solos al a
 Sumá una opción del tipo "8 clases por mes" al lado del plan libre. Le sirve a quien no puede ir siempre y hoy no se anota.
 
 ### Paso 4: Mirá tus números, no los de otros
-Ocupación por horario, asistencia y pagos de tu propio espacio. Con unos meses de datos vas a saber qué horarios abrir, cuáles cerrar y a quién llamar porque dejó de venir.
+Ocupación por horario, reservas y pagos de tu propio espacio. Con unos meses de datos vas a saber qué horarios abrir, cuáles cerrar y a quién llamar porque dejó de venir.
 
 ## Resumen
 

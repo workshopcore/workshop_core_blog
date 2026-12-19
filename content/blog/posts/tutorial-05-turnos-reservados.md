@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 5: Visualizando Turnos y Reservas"
 date: 2024-07-20T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a usar la vista de calendario para monitorear la ocupación de tus clases y gestionar las reservas de tus alumnos."
 tags: ["tutorial", "calendario", "reservas", "admin"]
@@ -15,25 +16,28 @@ La sección de **"Turnos reservados"** es tu herramienta diaria para ver qué es
 
 ## El Calendario de Clases
 
-Al ingresar, vas a ver una grilla con todas tus actividades programadas. Podés navegar por semanas para ver la programación futura o revisar qué pasó en semanas anteriores.
+Al ingresar, vas a ver un calendario mensual. Los días con reservas están habilitados: hacé clic en uno para ver sus clases. Podés cambiar de mes para mirar lo que viene o lo que ya pasó.
 
 ![Calendario de Turnos](/images/tutoriales/tutorial_05_turnos.png)
 
-Cada bloque de clase te muestra información vital de un vistazo:
-*   **Nombre de la clase**
+Cada clase del día te muestra:
 *   **Horario**
-*   **Ocupación**: Cuántos alumnos hay inscriptos sobre el total de cupos (ej: 5/12).
+*   **Nota**, si le pusiste una
+*   **Cantidad de reservas** y quiénes están anotados
 
 ## Gestionando una Clase Específica
 
-Si hacés clic en cualquier clase del calendario, podés ver el detalle de quiénes están anotados. Esto es fundamental para:
-*   Tomar asistencia (si lo hacés manualmente).
-*   Verificar quiénes vienen.
-*   Contactar a los alumnos de esa clase si hay algún cambio de último momento.
+Desde el detalle del día podés:
+*   Ver quiénes vienen a cada clase.
+*   Agregar a un alumno a mano.
+*   Cancelar la reserva de un alumno.
+*   Eliminar el turno, si esa clase no se va a dar.
+
+Tu Taller no registra la asistencia: la lista muestra quién reservó, no quién vino.
 
 ## Monitoreo de Ocupación
 
-Esta vista es excelente para detectar tendencias. ¿Las clases de la mañana están vacías? ¿Las de la tarde explotan? Usá esta información para ajustar tu oferta, quizás moviendo clases a horarios más populares o creando nuevas comisiones donde hay lista de espera.
+Esta vista es excelente para detectar tendencias. ¿Las clases de la mañana están vacías? ¿Las de la tarde explotan? Usá esta información para ajustar tu oferta, quizás moviendo clases a horarios más populares o creando nuevas comisiones donde siempre falta lugar.
 
 ## Próximos Pasos
 

@@ -1,6 +1,7 @@
 ---
 title: "Invitar y Sumar Alumnos en Segundos: Links Directos y Acceso Mágico por WhatsApp"
 date: 2026-10-31T17:30:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Descubrí las nuevas herramientas de TuTaller para sumar alumnos sin fricción: enlaces de invitación directa por WhatsApp y links mágicos de acceso en 1 clic."
 tags: ["novedades", "admin", "alumnos", "onboarding", "whatsapp", "usuarios"]
@@ -28,7 +29,7 @@ Dentro de la sección [Usuarios y créditos]({{< ref "tutorial-06-usuarios-credi
 Desde este panel tenés acceso inmediato a dos herramientas complementarias:
 
 ### Copiar link directo
-Con un solo clic copiás la dirección web personalizada de registro de tu espacio (ej: `https://tutaller.com.ar/app/pages/logon.html`). Podés pegarla en:
+Con un solo clic copiás la dirección web personalizada de registro de tu espacio (ej: `https://tuespacio.tutaller.com.ar/app/pages/logon.html`). Podés pegarla en:
 * La biografía o historias destacadas de tu cuenta de **Instagram**.
 * La respuesta automática o catálogo de **WhatsApp Business**.
 * Tu sitio web o emails informativos.

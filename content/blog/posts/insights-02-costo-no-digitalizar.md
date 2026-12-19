@@ -6,7 +6,6 @@ draft: false
 description: "Una guía para calcular con tus propios números cuánto tiempo te lleva gestionar tu taller o estudio a mano, y qué parte de ese tiempo podrías recuperar."
 tags: ["insights", "digitalización", "ROI", "eficiencia", "admin"]
 categories: ["Insights"]
-featured_image: "/images/insights/insights_02_costo.png"
 ---
 
 # El Costo Real de No Digitalizar Tu Taller

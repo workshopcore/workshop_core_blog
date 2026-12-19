@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 15: Gestión de Pagos y Usuarios"
 date: 2025-11-24T15:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a gestionar pagos mensuales, asignar créditos globales, desactivar usuarios y promover administradores en TuTaller."
 tags: ["tutorial", "administración", "pagos", "usuarios", "créditos", "admin"]
@@ -19,7 +20,7 @@ Desde el panel de administración, hacé clic en **"Usuarios y créditos"** en e
 
 ![Panel de Usuarios](/images/tutoriales/tutorial_15_users_list.png)
 
-La pantalla principal muestra una lista de todos tus usuarios activos, con información clave como nombre, email (protegido por privacidad), créditos disponibles y estado. Desde acá podés realizar tanto acciones individuales como operaciones globales.
+La pantalla principal muestra una lista de todos tus usuarios activos, con información clave como nombre, email, créditos disponibles y si tiene el mes pago. Desde acá podés realizar tanto acciones individuales como operaciones globales.
 
 ## Asignar Créditos a Todos los Usuarios
 
@@ -120,8 +121,7 @@ Para ver la lista de usuarios que fueron desactivados, hacé clic en la pestaña
 Desde acá podés:
 
 * Ver el listado completo de usuarios inactivos
-* Reactivar a un usuario si decide volver (haciendo clic en su botón de edición y seleccionando "Activar")
-* Consultar su historial y datos
+* Reactivar a un usuario si decide volver, con el botón verde que aparece junto a su nombre
 
 ## Casos de Uso Frecuentes
 
@@ -163,7 +163,7 @@ Desde acá podés:
 
 **Comunicación clara con nuevos admins**: Si promovés a alguien a administrador, asegurate de explicarle bien qué puede y qué no debe hacer en el panel. Considerá enviarle los enlaces a estos tutoriales.
 
-**Backup antes de acciones masivas**: Antes de usar "Agregar créditos a todos los usuarios", verificá dos veces la cantidad. No hay deshacer.
+**Cuidado con las acciones masivas**: Antes de usar "Agregar créditos a todos los usuarios", verificá dos veces la cantidad. No hay deshacer.
 
 ## Próximos Pasos
 

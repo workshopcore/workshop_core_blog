@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 13: Suscripciones a Clases Recurrentes"
 date: 2025-01-25T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé cómo tus alumnos pueden suscribirse a clases semanales fijas para asegurar su lugar automáticamente."
 tags: ["tutorial", "suscripciones", "alumnos", "clases recurrentes", "student"]
@@ -22,14 +23,15 @@ Desde la sección **"Suscripciones"** (o "Clases Semanales") en el menú, el alu
 ### Pasos para el Alumno:
 
 1.  Busca la clase deseada en la lista.
-2.  Hace clic en **"Suscribirse"**.
-3.  El sistema verificará si tiene créditos suficientes.
-4.  ¡Listo! Queda anotado fijo para esa clase todas las semanas.
+2.  La toca y confirma.
+3.  Queda suscripto, y el sistema le reserva los turnos de esa clase en los meses habilitados, mientras tenga créditos.
+
+Si preferís manejar vos los horarios fijos, podés desactivar esta opción para los alumnos desde **Configuración**.
 
 ## Ventajas
 
 *   **Comodidad**: Se olvidan de reservar cada semana.
-*   **Seguridad**: Su lugar está guardado, nadie se lo puede sacar.
+*   **Seguridad**: Su lugar queda reservado en los turnos que cubren sus créditos.
 *   **Organización**: Vos como administrador ya sabés con qué base de alumnos contás.
 
 ---

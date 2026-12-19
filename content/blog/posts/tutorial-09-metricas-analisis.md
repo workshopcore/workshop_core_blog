@@ -1,8 +1,9 @@
 ---
 title: "Tutorial 9: Métricas y Análisis de tu Taller"
 date: 2024-11-15T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
-description: "Descubrí cómo usar el panel de métricas para entender el rendimiento de tu negocio: ocupación, asistencia y crecimiento de usuarios."
+description: "Descubrí cómo usar el panel de métricas de tu espacio: reservas, créditos usados, lugares ocupados y alumnos activos, día a día."
 tags: ["tutorial", "métricas", "análisis", "admin"]
 categories: ["Tutoriales"]
 series: ["Comunicación y Métricas"]
@@ -11,7 +12,7 @@ featured_image: "/images/tutoriales/tutorial_09_metricas.png"
 
 # Tutorial 9: Métricas y Análisis
 
-Lo que no se mide, no se puede mejorar. La sección de **"Métricas"** te da una visión clara de la salud de tu negocio.
+Lo que no se mide, no se puede mejorar. La sección de **"Métricas"** te muestra la actividad de tu espacio, mes a mes. Está disponible en los planes pagos.
 
 ## El Dashboard de Métricas
 
@@ -19,22 +20,28 @@ Al ingresar, vas a ver un resumen visual del rendimiento de tu taller.
 
 ### Resumen General
 
-En la parte superior, encontrás los indicadores clave y gráficos de evolución:
+Elegí un mes en el calendario. Arriba vas a ver los totales de ese mes:
 
 ![Métricas Generales](/images/tutoriales/tutorial_09_metricas_top.png)
 
-*   **Reservas Totales**: Cuántos turnos se reservaron en el período.
-*   **Usuarios Activos**: Cuántos alumnos están participando regularmente.
-*   **Ocupación Promedio**: ¿Qué tan llenas están tus clases?
-*   **Créditos Consumidos**: Un indicador directo de la actividad real.
+*   **Total de reservas realizadas**
+*   **Créditos usados**
+*   **Notificaciones enviadas**
+*   **Registros de pago**: Cuántos pagos de cuota marcaste.
 
-### Detalle de Registros
+### Evolución Día a Día
 
-Más abajo, podés ver el detalle granular de cada movimiento en tu espacio:
+Más abajo hay un gráfico por cada métrica, con un punto por día:
 
-![Detalle de Registros](/images/tutoriales/tutorial_09_metricas_bottom.png)
+![Gráficos de métricas](/images/tutoriales/tutorial_09_metricas_bottom.png)
 
-Esta tabla te permite analizar día a día quién reservó, quién canceló y cómo fluyen los créditos en tu sistema.
+Además de los totales de arriba, incluyen:
+
+*   **Utilización de turnos**: El porcentaje de lugares reservados sobre los disponibles de ese día.
+*   **Estudiantes activos**: Cuántos alumnos distintos tuvieron reservas ese día.
+*   **Alertas creadas**: Cuántos alumnos pidieron que les avisen si se libera un lugar. Si se repite, puede ser señal de que falta un horario.
+
+Para ver quién está anotado en cada clase, usá **Turnos reservados** ([Tutorial 5]({{< ref "tutorial-05-turnos-reservados.md" >}})).
 
 ---
 

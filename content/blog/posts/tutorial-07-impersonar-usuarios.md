@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 7: Impersonar Usuarios para Soporte"
 date: 2024-09-10T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a usar la función de impersonación para ver la plataforma exactamente como la ven tus alumnos y resolver sus dudas rápidamente."
 tags: ["tutorial", "soporte", "usuarios", "admin"]
@@ -27,11 +28,11 @@ Una de las herramientas más potentes de TuTaller para el soporte al cliente es 
 
 ![Pantalla de Impersonación](/images/tutoriales/tutorial_07_impersonar.png)
 
-Inmediatamente, tu vista cambiará a la **App de Alumnos**. Vas a ver su perfil, sus créditos y su calendario. Todo lo que hagas (como reservar una clase) se registrará a nombre de ese usuario.
+Debajo se abre la **app del alumno**, dentro de la misma pantalla. Vas a ver su perfil, sus créditos y su calendario. Todo lo que hagas (como reservar una clase) se registrará a nombre de ese usuario.
 
 ## Cómo Salir
 
-Para volver a tu panel de administrador, buscá el botón o enlace de **"Dejar de impersonar"** o **"Volver al Admin"** que suele aparecer en la barra superior o en el menú de perfil.
+No hace falta cerrar sesión: tu panel de administrador sigue abierto alrededor. Para salir, entrá a cualquier otra sección del menú lateral.
 
 ---
 

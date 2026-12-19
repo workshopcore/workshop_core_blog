@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 16: Configuración Avanzada del Espacio"
 date: 2025-11-24T16:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a configurar permisos y restricciones en tu espacio: controlá qué pueden hacer los alumnos con sus suscripciones y créditos."
 tags: ["tutorial", "configuración", "permisos", "administración", "admin"]
@@ -15,26 +16,23 @@ Ya conocés lo básico de la configuración de tu espacio en TuTaller. En este t
 
 ## Accediendo a la Configuración
 
-Desde el panel de administración, hacé clic en **"Configuración"** en el menú lateral. Vas a ver tanto las opciones básicas (nombre, precios, colores) como las opciones avanzadas de permisos al final del formulario.
+Desde el panel de administración, hacé clic en **"Configuración"** en el menú lateral. Vas a ver tanto las opciones básicas (nombre, dirección, colores) como las opciones avanzadas de permisos al final del formulario.
 
 ![Panel de Configuración](/images/tutoriales/tutorial_16_config_panel.png)
 
 ## Opciones de Configuración Básica
 
-En la parte superior del panel encontrás las opciones que ya vimos en el Tutorial 2:
+En la parte superior del panel encontrás los datos que ya vimos en el Tutorial 2:
 
-* **Nombre del espacio**: El nombre comercial de tu taller
-* **Descripción**: Un texto que aparece en la bienvenida a nuevos usuarios
-* **Alias**: El identificador único en la URL
-* **Precio de suscripción mensual**: El valor que cobras por mes
-* **Créditos incluidos en la suscripción**: Cuántos créditos recibe cada alumno mensualmente
-* **Colores primario y secundario**: La paleta de marca de tu espacio
+* **Nombre, emoji, sector y modalidad** de tu espacio
+* **Dirección, ciudad y país**
+* **Logo y colores**
 
-Estas opciones definen la identidad y el modelo de negocio de tu taller.
+Más abajo están las reglas de cancelación: límite de créditos acumulados, días de validez y horas previas para cancelar.
 
 ## Configuración de Permisos
 
-Al final del formulario encontrás dos toggles críticos que determinan el nivel de autonomía que le das a tus alumnos:
+Al final del formulario encontrás los toggles que determinan el nivel de autonomía que le das a tus alumnos:
 
 ![Opciones de Permisos](/images/tutoriales/tutorial_16_config_toggles.png)
 
@@ -51,9 +49,8 @@ Esta opción controla si los alumnos pueden **editar sus propias clases recurren
 
 **Cuando está DESACTIVADA**:
 * Los alumnos NO pueden tocar sus suscripciones
-* Ves el mensaje de error si intentan editar
 * Solo vos (como admin) podés suscribirlos o desuscribirlos de clases recurrentes
-* Útil para talleres con estructura muy rígida o programas obligat orios
+* Útil para talleres con estructura muy rígida o programas obligatorios
 
 **¿Cuándo desactivarla?**
 
@@ -111,10 +108,10 @@ Esta opción te permite abrir una **ventana de mantenimiento** cada vez que habi
 
 ## Combinaciones Comunes de Configuración
 
-### Gimnasio Flexible (Más Común)
+### Espacio Flexible
 
 * ✅ Alumnos administran suscripciones: **ACTIVADO**
-* ✅ Uso de créditos sin pago: **DESACTIVADO**
+* ❌ Uso de créditos sin pago: **DESACTIVADO**
 
 **Filosofía**: Libertad para elegir clases, pero deben estar al día con el pago para recuperar.
 
@@ -134,7 +131,7 @@ Esta opción te permite abrir una **ventana de mantenimiento** cada vez que habi
 
 ## Guardando los Cambios
 
-Una vez que ajustaste las opciones según tu modelo de negocio, no te olvides de hacer clic en el botón **"Guardar"** al final del formulario. Los cambios se aplican de inmediato y afectan el comportamiento de todos tus alumnos.
+Los toggles se guardan solos al tocarlos. Los límites numéricos tienen su propio botón **"Guardar"** al lado. Los cambios se aplican a todos tus alumnos.
 
 ## Impacto en la Experiencia del Alumno
 
@@ -161,11 +158,11 @@ Estas configuraciones cambian directamente lo que los usuarios ven y pueden hace
 
 ## Próximos Pasos
 
-Con tu espacio completamente configurado, tenés control total sobre cómo se comporta la plataforma. En el próximo tutorial vamos a ver los diferentes tipos de **emails automáticos** que envía el sistema, para que sepas qué comunicaciones están recibiendo tus alumnos.
+Con tu espacio configurado, podés sumar información a cada clase con notas y colores.
 
 ---
 
-*Continuá con el Tutorial 17: Emails Enviados por la Aplicación (próximamente) para conocer todas las notificaciones automáticas del sistema.*
+*Continuá con el [Tutorial 17: Notas en Turnos]({{< ref "tutorial-17-notas-turnos.md" >}}) para aprender a usarlas.*
 
 ## Resumen
 

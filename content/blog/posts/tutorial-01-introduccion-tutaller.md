@@ -1,6 +1,7 @@
 ---
 title: "Tutorial 1: Primeros Pasos en TuTaller - Conociendo el Panel de Administración"
 date: 2024-03-15T10:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
 description: "Aprendé a navegar por el panel de administración de TuTaller y descubrí todas las herramientas disponibles para gestionar tu espacio de clases de forma eficiente."
 tags: ["tutorial", "dashboard", "administración", "admin"]
@@ -30,16 +31,16 @@ Acá es donde vas a pasar la mayor parte del tiempo configurando tu oferta:
 
 ### Gestión de Usuarios
 Herramientas para administrar a tu comunidad:
-*   **Usuarios y créditos**: Tu base de datos de alumnos. Podés ver sus créditos, asignar planes y gestionar sus cuentas.
+*   **Usuarios y créditos**: Tu base de datos de alumnos. Podés ver y cargar sus créditos, marcar el mes pago y gestionar sus cuentas.
 *   **Impersonar usuario**: Una herramienta muy útil para ver la plataforma exactamente como la ve un alumno específico, ideal para ayudarlos si tienen dudas.
 
 ### Monitoreo y Análisis
 Para saber qué está pasando en tu taller:
 *   **Turnos reservados**: Un calendario visual con todas las reservas confirmadas.
-*   **Métricas**: Estadísticas clave sobre el rendimiento de tu espacio.
+*   **Métricas**: Estadísticas sobre la actividad de tu espacio (planes pagos).
 
 ### Configuración y Comunicación
-*   **Configuración**: Donde personalizás tu espacio, definís precios y reglas.
+*   **Configuración**: Donde ves los datos de tu espacio, cambiás el logo y definís las reglas de cancelación y recupero.
 *   **Enviar notificación**: Para comunicarte directamente con tus alumnos.
 
 ## Adaptándose a Tu Dispositivo
@@ -52,7 +53,7 @@ Si estás en la computadora, vas a ver el menú lateral siempre visible. Si est�
 
 ## Próximos Pasos
 
-Ahora que ya te ubicás en el panel, es hora de empezar a configurar tu espacio. En el próximo tutorial vamos a ver en detalle la sección de **Configuración**, donde vas a poder ponerle nombre a tu taller, definir los precios de tus suscripciones y personalizar la apariencia.
+Ahora que ya te ubicás en el panel, es hora de empezar a configurar tu espacio. En el próximo tutorial vamos a ver en detalle la sección de **Configuración**, donde vas a poder revisar los datos de tu taller, cambiar el logo y definir las reglas de cancelación.
 
 ---
 

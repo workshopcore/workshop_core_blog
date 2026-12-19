@@ -1,157 +1,116 @@
 ---
 title: "Tips 03: Gestionar Pagos Sin Complicaciones"
 date: 2025-11-24T11:00:00-03:00
+lastmod: 2026-12-19T13:00:00-03:00
 draft: false
-description: "Simplificá la gestión de pagos mensuales de tu taller o estudio: métodos de cobro, seguimiento de cuotas y cómo evitar conflictos con alumnos."
+description: "Cómo ordenar el cobro de la cuota en tu taller o estudio: medios de pago, vencimiento, recordatorios, atrasos y aumentos, con mensajes para copiar."
 tags: ["tips", "pagos", "administración", "finanzas", "admin"]
 categories: ["Tips"]
-featured_image: "/images/tips/tips_03_pagos.png"
 ---
 
 # Gestionar Pagos Sin Complicaciones
 
-La gestión de pagos es una de las tareas más delicadas en la administración de un taller. Necesitás cobrar para sostener tu negocio, pero también mantener buena relación con tus alumnos. Acá te compartimos estrategias efectivas.
+Cobrar la cuota es una de las partes más incómodas de tener un taller. Con reglas claras y un registro al día, se vuelve un trámite. Estas son algunas prácticas que ayudan. Los días y montos son ejemplos: adaptalos a tu espacio.
 
-## 1. Definí Métodos de Pago Claros
+## 1. Definí los Medios de Pago
 
-Cuantas más opciones ofrezcas, más fácil será para tus alumnos pagarte.
+Elegí los que te resulten cómodos y publicalos en un lugar fijo:
 
-**Métodos recomendados:**
-* **Transferencia bancaria** (CBU/CVU/Alias)
-* **MercadoPago** o similar
-* **Efectivo** (si preferís no tener que ir a un cajero)
+* **Transferencia** (alias o CVU)
+* **Billetera virtual**
+* **Efectivo**
 
-**Tip**: Publicá esta información en un lugar visible - por ejemplo, en las notificaciones de TuTaller o en tu Instagram destacado.
+Tenerlos siempre en el mismo lugar, por ejemplo en una historia destacada de Instagram, evita repetirlos por mensaje.
 
-## 2. Establecé Fechas de Vencimiento Claras
+## 2. Poné una Fecha de Vencimiento
 
-La ambigüedad genera conflictos.
+Una misma fecha para todos evita malentendidos.
 
-**Recomendación**: Vencimiento los **días 10 de cada mes**
+**Ejemplo:** "La cuota se paga del 1 al 10 de cada mes."
 
-Esto te da:
-* Margen para procesar pagos  de los primeros días
-* Tiempo de gestión antes de mitad de mes
-* Flexibilidad sin ser muy permisivo
+## 3. Registrá Cada Pago Cuando Llega
 
-**Comunícalo así**: "Las cuotas vencen el 10 de cada mes. Podés pagar desde el 1° sin problema."
+En [Tu Taller](https://tutaller.com.ar), entrá a **Usuarios y créditos**, editá al alumno y **marcá el mes como pago**. El alumno recibe un aviso en la app y vos ves en la lista quién está al día.
 
-## 3. Usá la Función "Marcar Mes como Pagado"
+Hacelo en el momento: reconstruir los pagos a fin de mes lleva mucho más tiempo. El paso a paso está en el [Tutorial 15]({{< ref "tutorial-15-gestion-pagos-usuarios.md" >}}).
 
-En [TuTaller](https://tutaller.com.ar), desde **Usuarios y Créditos** > editar usuario, podés **marcar meses como pagados**.
+## 4. Recordá la Cuota con un Mensaje Fijo
 
-**Beneficios:**
-* Registro histórico de pagos
-* Interacción con bloqueo de créditos (ver Tutorial 16)
-* Auditoría al final del mes
+Muchos atrasos son olvidos. Un recordatorio igual para todos, siempre en la misma fecha, es menos incómodo que escribirle a cada uno.
 
-**Rutina recomendada:** Cada vez que recibís un pago, inmediatamente abrís el perfil del alumno y marcas el mes.
+**Unos días antes del vencimiento, a todos:**
+```
+Hola! Les recuerdo que la cuota de este mes vence el día 10.
+Si ya pagaste, no hace falta que hagas nada.
+```
 
-## 4. Automatizá los Recordatorios
+**Después del vencimiento, solo a quien falta:**
+```
+Hola! No me figura la cuota de este mes.
+Me confirmás si la pagaste? Gracias!
+```
 
-No esperes a que se olviden.
+En Tu Taller podés escribir estos avisos desde **Enviar notificación**, para todos o para los alumnos que elijas. El envío lo hacés vos: la app no manda recordatorios de pago automáticos.
 
-**Calendario de notificaciones:**
-* **Día 5**: "Recordatorio amigable: la cuota de [mes] vence el 10"
-* **Día 11**: "Hola [nombre], no registramos tu pago de [mes]. ¿Lo podés confirmar?"
-* **Día 15**: Mensaje personalizado por WhatsApp o llamado
+## 5. Decidí Qué Pasa con los Atrasos
 
-**Tono**: Siempre amigable y profesional. El 90% de los casos son olvidos honestos.
+Definilo antes de que pase y comunicalo al inscribir.
 
-## 5. Implementá Consecuencias Progresivas
+**Ejemplo de política:**
+1. **Hasta el día 10:** todo normal.
+2. **Del 11 al 20:** recordatorio, y no se pueden usar créditos a recuperar.
+3. **Después del 20:** lo hablan en persona.
 
-Si un alumno no paga, necesitás tener una política clara.
+El segundo paso se puede configurar en Tu Taller: elegís si quien no tiene el mes pago puede usar sus créditos a recuperar. Está explicado en el [Tutorial 16]({{< ref "tutorial-16-configuracion-espacio.md" >}}).
 
-**Sistema sugerido:**
-1. **Días 1-10**: Sin consecuencias
-2. **Días 11-15**: Recordatorio, no puede usar créditos de recuperación (activar en configuración)
-3. **Día 20**: Suspensión temporal de reservas
-4. **Día 30**: Desactivación de la cuenta
+## 6. Sé Flexible, con un Límite
 
-**Importante**: Comunicá esta política al inicio, no cuando el problema ya está.
+Cualquiera puede tener un mes difícil. Podés ofrecer dividir la cuota en dos pagos o pausar la inscripción por un tiempo. Lo importante es acordar hasta cuándo, para no acumular meses de deuda.
 
-## 6. Ofrecé Flexibilidad (Pero con Límites)
+Si un alumno deja de venir por un tiempo, podés desactivar su cuenta y reactivarla cuando vuelva.
 
-La vida pasa. Un alumno puede tener un mes difícil.
+## 7. No Confundas Créditos con Cuota
 
-**Opciones:**
-* **Planes de pago**: Dividir el mes en 2 pagos
-* **Suspensión temporal**: Congelar su cuenta por 1-2 meses
-* **Descuentos por situación**: Evalúa caso por caso
+Son dos cosas distintas:
 
-**Límite**: No más de 2 meses de atraso. Después, es mejor tener una conversación honesta.
+1. El alumno paga la cuota y **marcás el mes como pago**.
+2. Le **cargás los créditos** del mes.
+3. Con esos créditos **reserva sus clases**.
 
-## 7. Llevá Control en una Planilla
+El pago es tu registro de cobro. Los créditos son lo que el alumno usa para reservar.
 
-Además de TuTaller, es útil tener un Excel o Google Sheets con:
+## 8. Revisá el Precio con Frecuencia
 
-| Nombre | Cuota Mensual | Enero | Febrero | Marzo | ... |
-|--------|---------------|-------|---------|-------|-----|
-| Juan P | 20.000        | ✅     | ✅       | ❌     |     |
-| María G| 20.000        | ✅     | ✅       | ✅     |     |
+Poné en la agenda cuándo vas a revisar la cuota, para que no te corran los costos. Al comunicar un aumento:
 
-Esto te da una vista rápida de quién está al día.
+* Avisá con tiempo.
+* Contá qué incluye la cuota.
+* Mandá el mismo mensaje a todos, el mismo día.
 
-## 8. Separá Créditos de Cuotas
+**Plantilla:**
+```
+Hola! Les cuento que desde el __/__ la cuota pasa a $____.
+Incluye ____ y ____.
+Gracias por seguir eligiendo el taller.
+```
 
-Muchos talleres confunden "cargar créditos" con "cobrar cuota".
+## 9. Dejá Constancia
 
-**Sistema recomendado con [TuTaller](https://tutaller.com.ar):**
-1. El alumno paga la cuota → Lo marcas como pagado en su perfil
-2. A principio de mes, cargás créditos a todos los que pagaron
-3. Los créditos son la moneda para reservar, no el registro del pago
+Un comprobante de transferencia o un mensaje de "recibido" alcanza para evitar dudas. Si necesitás emitir facturas, consultalo con tu contador: Tu Taller registra el mes pago, no factura.
 
-**Beneficio**: Clara separación entre finanzas y operación.
+## Errores Comunes
 
-## 9. Evaluá Tu Precio Regularmente
-
-La inflación es real. Ajustar precios no es malo, es necesario.
-
-**Frecuencia recomendada:** Cada 3-6 meses
-
-**Cómo comunicarlo:**
-* Con 15 días de anticipación mínimo
-* Explicando brevemente el motivo
-* Agradeciendo la comprensión
-
-**Ejemplo**: "A partir del 1/12, la cuota será de $25.000 (antes $20.000). Seguimos comprometidos con la mejor experiencia para vos."
-
-## 10. Generá Comprobantes Si es Posible
-
-Aunque no seas monotributista (o sí), ofrecer comprobante suma transparencia.
-
-**Opciones:**
-* Recibo manual firmado
-* Email confirmando el pago
-* Comprobante desde MercadoPago/transferencia
-
-**Ventaja SEO**: "gimnasio con factura [tu zona]" puede atraer clientes que buscan formalidad.
-
-## Errores Comunes a Evitar
-
-❌ **No comunicar cambios de precio con tiempo**  
-❌ **Ser inconsistente con las reglas** (cobrarle a unos y a otros no)  
-❌ **Dejar pasar muchos meses de atraso sin actuar**  
-❌ **Mezclar amistad con negocio** (mis amigos pagan como todos)  
-❌ **No tener cómo demostrar quién pagó y quién no**  
+* Avisar un aumento sobre la fecha.
+* Aplicar las reglas a algunos alumnos y a otros no.
+* Dejar pasar varios meses de atraso sin hablarlo.
+* No tener cómo saber quién pagó.
 
 ## Resumen
 
-✅ Ofrecé múltiples métodos de pago  
-✅ Vencimiento claro (ej: día 10)  
-✅ Marcá pagos en TuTaller apenas los recibís  
-✅ Automatizá recordatorios amigables  
-✅ Política de consecuencias clara y progresiva  
-✅ Flexibilidad con límites  
-✅ Control en planilla auxiliar  
-✅ Separá créditos de cuotas  
-✅ Ajustá precios según inflación  
-✅ Generá comprobantes  
+1. Medios de pago y vencimiento, publicados en un lugar fijo.
+2. Cada pago registrado cuando llega.
+3. Un recordatorio igual para todos, en la misma fecha.
+4. Una política de atrasos conocida de antemano.
+5. Aumentos avisados con tiempo.
 
-Gestionar pagos con orden y claridad reduce conflictos, mejora tu flujo de caja y te deja más tiempo para lo que realmente importa: dar buenas clases.
-
-**¿Querés simplificar tu gestión de pagos?** [Descubrí cómo TuTaller](https://tutaller.com.ar) automatiza recordatorios, registra pagos y te ayuda a mantener todo organizado.
-
----
-
-*¿Cómo manejás los pagos en tu taller? ¿Tenés algún sistema que te funcione especialmente bien? Compartí en los comentarios.*
+Si hoy llevás los pagos en una planilla, podés [crear tu espacio gratis en Tu Taller](https://tutaller.com.ar) y marcar ahí quién pagó el mes: es gratis hasta 30 alumnos y no pide tarjeta.
