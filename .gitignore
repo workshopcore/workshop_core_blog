@@ -19,3 +19,15 @@ Thumbs.db
 
 /docs/
 /marketing/
+
+# Internal notes: this repo is public (GitHub Pages)
+/local_docs/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.claude/
+.gemini/
+.geminiignore
+/FEATURE_*.md
+.env*
