@@ -453,3 +453,9 @@ main {
 .pv4-l {
   padding-bottom: 1rem !important;
 }
+/* Buttons linking to the landing (nav + end-of-post CTA). .white is forced dark above. */
+a.wc-cta-btn,
+a.wc-cta-btn:visited,
+a.wc-cta-btn:hover {
+  color: #ffffff !important;
+}

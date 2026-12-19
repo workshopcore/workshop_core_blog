@@ -66,6 +66,7 @@
         nested-links {{ $.Param "text_color" | compare.Default "mid-gray" }} {{ compare.Conditional (compare.Eq
         $.Site.Language.LanguageDirection "rtl" ) "pl4-l" "pr4-l" }} w-two-thirds-l">
         {{- .Content -}}
+        {{- partials.Include "cta-tutaller.html" . -}}
         {{- partials.Include "tags.html" . -}}
         <div class="mt6 instapaper_ignoref">
             {{ if .Site.Config.Services.Disqus.Shortname }}

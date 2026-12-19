@@ -1,5 +1,5 @@
 ---
-title: "5 Tips para Reducir el Ausentismo en tu Taller o Gimnasio"
+title: "5 Tips para Reducir el Ausentismo en tu Taller o Estudio"
 date: 2024-08-15T10:00:00-03:00
 draft: false
 description: "Descubrí estrategias probadas para reducir el no-show de tus alumnos: recordatorios automáticos, políticas claras y sistemas de incentivos que realmente funcionan."

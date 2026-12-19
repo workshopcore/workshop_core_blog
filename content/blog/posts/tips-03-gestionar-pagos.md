@@ -2,7 +2,7 @@
 title: "Tips 03: Gestionar Pagos Sin Complicaciones"
 date: 2025-11-24T11:00:00-03:00
 draft: false
-description: "Simplificá la gestión de pagos mensuales de tu gimnasio o taller: métodos de cobro, seguimiento de cuotas y cómo evitar conflictos con alumnos."
+description: "Simplificá la gestión de pagos mensuales de tu taller o estudio: métodos de cobro, seguimiento de cuotas y cómo evitar conflictos con alumnos."
 tags: ["tips", "pagos", "administración", "finanzas", "admin"]
 categories: ["Tips"]
 featured_image: "/images/tips/tips_03_pagos.png"

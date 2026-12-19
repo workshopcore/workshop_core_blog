@@ -2,7 +2,7 @@
 title: "Insights 02: El Costo Real de No Digitalizar Tu Taller"
 date: 2025-11-24T13:00:00-03:00
 draft: false
-description: "Calculá cuánto dinero y tiempo perdés por seguir gestionando tu gimnasio de forma manual. Análisis con números reales y ROI de la digitalización."
+description: "Calculá cuánto dinero y tiempo perdés por seguir gestionando tu taller o estudio de forma manual. Análisis con números reales y ROI de la digitalización."
 tags: ["insights", "digitalización", "ROI", "eficiencia", "admin"]
 categories: ["Insights"]
 featured_image: "/images/insights/insights_02_costo.png"

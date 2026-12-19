@@ -134,7 +134,7 @@ Los que se adelanten a esta tendencia van a liderar el mercado.
 
 Si administrás un espacio fitness y todavía gestionás todo en papel y teléfono, estás compitiendo con una mano atada. La digitalización no es opcional.
 
-**¿Listo para dar el salto digital?** [Conocé TuTaller](https://tutaller.com.ar), la plataforma argentina diseñada específicamente para gimnasios y talleres como el tuyo.
+**¿Listo para dar el salto digital?** [Conocé TuTaller](https://tutaller.com.ar), la plataforma argentina diseñada para talleres, estudios y espacios de clases como el tuyo.
 
 ---
 

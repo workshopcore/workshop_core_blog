@@ -1,4 +1,4 @@
 ---
 title: "Admin"
-description: "Contenido para administradores de talleres y gimnasios."
+description: "Contenido para quienes administran talleres, estudios y espacios de clases."
 ---
